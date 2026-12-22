@@ -1,0 +1,4 @@
+﻿aws_s3_bucket.this
+aws_s3_bucket_public_access_block.this
+aws_s3_bucket_server_side_encryption_configuration.this
+aws_s3_bucket_versioning.this

@@ -1,0 +1,12 @@
+Plan: 0 to add, 0 to change, 4 to destroy.
+
+aws_s3_bucket_public_access_block.this: Destroying... [id=shivratna-tf-s3-20261222172736571800000001]
+aws_s3_bucket_server_side_encryption_configuration.this: Destroying... [id=shivratna-tf-s3-20261222172736571800000001]
+aws_s3_bucket_versioning.this: Destroying... [id=shivratna-tf-s3-20261222172736571800000001]
+aws_s3_bucket_server_side_encryption_configuration.this: Destruction complete after 0s
+aws_s3_bucket_public_access_block.this: Destruction complete after 1s
+aws_s3_bucket_versioning.this: Destruction complete after 1s
+aws_s3_bucket.this: Destroying... [id=shivratna-tf-s3-20261222172736571800000001]
+aws_s3_bucket.this: Destruction complete after 1s
+
+Destroy complete! Resources: 4 destroyed.

@@ -1,0 +1,15 @@
+aws_s3_bucket.this: Creating...
+aws_s3_bucket.this: Creation complete after 2s [id=shivratna-tf-s3-20261222172736571800000001]
+aws_s3_bucket_public_access_block.this: Creating...
+aws_s3_bucket_server_side_encryption_configuration.this: Creating...
+aws_s3_bucket_versioning.this: Creating...
+aws_s3_bucket_public_access_block.this: Creation complete after 0s [id=shivratna-tf-s3-20261222172736571800000001]
+aws_s3_bucket_server_side_encryption_configuration.this: Creation complete after 1s [id=shivratna-tf-s3-20261222172736571800000001]
+aws_s3_bucket_versioning.this: Creation complete after 2s [id=shivratna-tf-s3-20261222172736571800000001]
+
+Apply complete! Resources: 4 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+bucket_arn = "arn:aws:s3:::shivratna-tf-s3-20261222172736571800000001"
+bucket_name = "shivratna-tf-s3-20261222172736571800000001"
