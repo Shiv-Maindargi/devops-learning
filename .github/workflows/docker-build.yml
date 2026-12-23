@@ -1,0 +1,29 @@
+name: Build nginx Docker image
+
+on:
+  push:
+    paths:
+      - "docker-nginx/**"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v4
+
+      - name: Build the image
+        run: docker build -t my-nginx:${{ github.sha }} docker-nginx
+
+      - name: Run the container
+        run: docker run -d --name web -p 8080:80 my-nginx:${{ github.sha }}
+
+      - name: Test the web page
+        run: |
+          sleep 3
+          curl --fail http://localhost:8080
+
+      - name: Show image size
+        run: docker images my-nginx
