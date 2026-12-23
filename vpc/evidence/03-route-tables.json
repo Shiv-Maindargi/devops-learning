@@ -1,0 +1,42 @@
+﻿[
+    {
+        "Name": "Shivratna-private-rt",
+        "Subnets": [
+            "subnet-0e5b287e7c2765d99",
+            "subnet-01e67f039c90d7910"
+        ],
+        "Routes": [
+            [
+                "10.0.0.0/16",
+                "local"
+            ]
+        ]
+    },
+    {
+        "Name": null,
+        "Subnets": [],
+        "Routes": [
+            [
+                "10.0.0.0/16",
+                "local"
+            ]
+        ]
+    },
+    {
+        "Name": "Shivratna-public-rt",
+        "Subnets": [
+            "subnet-08e25c1679116b41d",
+            "subnet-002b4b5c0fc778572"
+        ],
+        "Routes": [
+            [
+                "10.0.0.0/16",
+                "local"
+            ],
+            [
+                "0.0.0.0/0",
+                "igw-098dad7ad25a841f2"
+            ]
+        ]
+    }
+]
