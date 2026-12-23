@@ -1,0 +1,27 @@
+﻿[
+    {
+        "Id": "i-0cffd61ddaf01e708",
+        "Type": "t3.micro",
+        "AZ": "ap-south-1c",
+        "PublicIp": "13.235.53.248",
+        "State": "running",
+        "Tags": [
+            {
+                "Key": "Name",
+                "Value": "Shivratna-web-ec2"
+            },
+            {
+                "Key": "Owner",
+                "Value": "Shivratna"
+            },
+            {
+                "Key": "Project",
+                "Value": "devops-learning"
+            },
+            {
+                "Key": "ManagedBy",
+                "Value": "terraform"
+            }
+        ]
+    }
+]

@@ -1,0 +1,3 @@
+﻿ami_id = "ami-095ce49368f12e811"
+public_ip = "13.235.53.248"
+website_url = "http://13.235.53.248"
